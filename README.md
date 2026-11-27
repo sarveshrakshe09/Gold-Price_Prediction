@@ -1,4 +1,4 @@
-# 🪙 Explainable Gold Price Predictor (USD & INR)
+# 🪙 Gold Price Predictor (USD & INR)
 
 A beginner-friendly data science project built in Python (Google Colab) that predicts future gold rates in both **US Dollars ($)** and **Indian Rupees (₹)**. 
 
